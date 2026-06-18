@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "88931468991",
+    "project_id": "stylesavvy-6fc7b",
+    "storage_bucket": "stylesavvy-6fc7b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88931468991:android:a49ecd89cd534e705a280a",
+        "android_client_info": {
+          "package_name": "com.example.stylesavvy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKBY8meCGfp-JCWPqT0aOp7TL3tyWy6Fw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
